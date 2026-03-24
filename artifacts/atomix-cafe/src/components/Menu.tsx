@@ -58,7 +58,7 @@ export function Menu() {
         
         <div className="text-center mb-16">
           <FadeIn>
-            <h2 className="text-primary font-medium tracking-widest uppercase mb-4">Culinary Excellence</h2>
+            <h2 className="font-display text-primary font-medium tracking-widest uppercase mb-4">Culinary Excellence</h2>
             <h3 className="font-display text-4xl md:text-5xl font-bold text-foreground">
               Discover Our Menu
             </h3>
@@ -89,7 +89,7 @@ export function Menu() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-8">
           {menuData[activeCategory].map((item, index) => (
             <FadeIn key={`${activeCategory}-${index}`} delay={index * 0.1}>
-              <div className="group relative p-4 rounded-xl hover:bg-card/50 transition-colors border border-transparent hover:border-white/5">
+              <div className="group relative p-4 rounded-xl bg-card/50 backdrop-blur-sm border border-white/8 hover:border-primary/30 hover:shadow-[0_4px_20px_-5px_rgba(245,158,11,0.25)] transition-all duration-300">
                 <div className="flex justify-between items-baseline mb-2">
                   <h4 className="font-display text-xl font-bold text-foreground group-hover:text-primary transition-colors">
                     {item.name}

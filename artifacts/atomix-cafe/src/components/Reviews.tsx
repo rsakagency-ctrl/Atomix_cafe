@@ -31,7 +31,7 @@ export function Reviews() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center mb-16">
           <FadeIn>
-            <h2 className="text-primary font-medium tracking-widest uppercase mb-4">Testimonials</h2>
+            <h2 className="font-display text-primary font-medium tracking-widest uppercase mb-4">Testimonials</h2>
             <h3 className="font-display text-4xl md:text-5xl font-bold text-foreground">
               What Our Guests Say
             </h3>
@@ -41,8 +41,8 @@ export function Reviews() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {reviews.map((review, i) => (
             <FadeIn key={i} delay={i * 0.2}>
-              <div className="bg-card border border-white/5 rounded-2xl p-8 h-full flex flex-col relative group hover:border-primary/30 transition-colors">
-                <Quote className="absolute top-6 right-6 text-white/5 w-12 h-12 rotate-180 group-hover:text-primary/10 transition-colors" />
+              <div className="bg-card/40 backdrop-blur-sm border border-white/10 rounded-2xl p-8 h-full flex flex-col relative group hover:border-primary/30 transition-colors">
+                <Quote className="absolute top-6 right-6 text-primary/20 w-12 h-12 rotate-180 group-hover:text-primary/40 transition-colors" />
                 
                 <div className="flex gap-1 mb-6">
                   {[...Array(review.rating)].map((_, index) => (

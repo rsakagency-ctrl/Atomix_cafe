@@ -2,7 +2,7 @@ import { Coffee, Instagram, Facebook, MapPin, Phone } from "lucide-react";
 
 export function Footer() {
   return (
-    <footer className="bg-background border-t border-white/5 pt-16 pb-8">
+    <footer className="bg-[#140b08] border-t border-primary/20 pt-16 pb-8">
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
           
@@ -19,10 +19,10 @@ export function Footer() {
               Jorhat's premier rooftop cafe. Experience luxurious dining, crafted coffee, and aesthetic neon vibes right in the heart of the city.
             </p>
             <div className="flex gap-4">
-              <a href="#" className="w-10 h-10 rounded-full bg-card border border-white/5 flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary/50 transition-all">
+              <a href="#" className="w-10 h-10 rounded-full bg-card border border-white/5 flex items-center justify-center text-muted-foreground hover:text-primary transition-colors">
                 <Instagram className="w-4 h-4" />
               </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-card border border-white/5 flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary/50 transition-all">
+              <a href="#" className="w-10 h-10 rounded-full bg-card border border-white/5 flex items-center justify-center text-muted-foreground hover:text-primary transition-colors">
                 <Facebook className="w-4 h-4" />
               </a>
             </div>

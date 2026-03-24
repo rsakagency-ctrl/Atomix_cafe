@@ -9,14 +9,14 @@ export function Contact() {
         
         <div className="text-center mb-16">
           <FadeIn>
-            <h2 className="text-primary font-medium tracking-widest uppercase mb-4">Visit Us</h2>
+            <h2 className="font-display text-primary font-medium tracking-widest uppercase mb-4">Visit Us</h2>
             <h3 className="font-display text-4xl md:text-5xl font-bold text-foreground">
               Find Your Vibe
             </h3>
           </FadeIn>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 bg-background border border-white/5 rounded-3xl overflow-hidden shadow-2xl">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 bg-gradient-to-br from-primary/10 to-accent/5 rounded-2xl overflow-hidden shadow-2xl">
           
           {/* Contact Info */}
           <div className="p-8 md:p-12 flex flex-col justify-center">
@@ -86,7 +86,7 @@ export function Contact() {
           </div>
 
           {/* Map */}
-          <div className="h-[400px] lg:h-auto min-h-[400px] relative bg-muted">
+          <div className="h-[400px] lg:h-auto min-h-[400px] relative bg-muted border border-primary/30 rounded-2xl overflow-hidden m-4 lg:m-0 lg:rounded-l-none">
             <iframe 
               src="https://maps.google.com/maps?q=Atomix%20Cafe,%20Baruah%20Chariali,%20Jorhat,%20Assam&t=&z=16&ie=UTF8&iwloc=&output=embed" 
               width="100%" 

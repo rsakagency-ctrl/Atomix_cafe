@@ -30,7 +30,7 @@ export function Gallery() {
         
         <div className="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
           <FadeIn>
-            <h2 className="text-primary font-medium tracking-widest uppercase mb-4">Aesthetics</h2>
+            <h2 className="font-display text-primary font-medium tracking-widest uppercase mb-4">Aesthetics</h2>
             <h3 className="font-display text-4xl md:text-5xl font-bold text-foreground">
               The Atomix Vibe
             </h3>
@@ -49,9 +49,9 @@ export function Gallery() {
                 <img 
                   src={img.src} 
                   alt={img.alt} 
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                <div className="absolute inset-0 bg-gradient-to-t from-primary/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
                   <span className="text-white font-medium tracking-wide">{img.alt}</span>
                 </div>
               </div>

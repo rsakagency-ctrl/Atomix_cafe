@@ -23,11 +23,18 @@ export function Highlights() {
   return (
     <section className="py-20 bg-background relative z-10 -mt-4">
       <div className="container mx-auto px-4 md:px-6">
+        <div className="text-center mb-16">
+          <FadeIn>
+            <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mb-4">
+              Why Choose Atomix?
+            </h2>
+          </FadeIn>
+        </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {highlights.map((item, i) => (
             <FadeIn key={i} delay={i * 0.2}>
-              <div className="bg-card/50 backdrop-blur-sm border border-white/5 rounded-2xl p-8 hover:-translate-y-2 transition-all duration-300 box-glow-hover group">
-                <div className="h-16 w-16 rounded-xl bg-primary/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+              <div className="bg-card/40 backdrop-blur-sm border border-white/10 hover:border-primary/40 hover:shadow-[0_8px_30px_-5px_rgba(245,158,11,0.3)] transition-all duration-300 rounded-2xl p-8 group">
+                <div className="h-16 w-16 rounded-full bg-primary/15 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 text-primary">
                   {item.icon}
                 </div>
                 <h3 className="text-xl font-bold text-foreground mb-3 font-display">{item.title}</h3>

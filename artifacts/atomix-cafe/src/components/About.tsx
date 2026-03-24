@@ -16,7 +16,7 @@ export function About() {
               <img 
                 src={`${import.meta.env.BASE_URL}images/about-img.png`} 
                 alt="Atomix Cafe Interior" 
-                className="relative z-10 w-full h-auto object-cover rounded-2xl border border-white/10 shadow-2xl"
+                className="relative z-10 w-full h-auto object-cover rounded-2xl border border-white/10 shadow-2xl ring-2 ring-primary/30 ring-offset-4 ring-offset-background"
               />
               {/* Badge overlay */}
               <div className="absolute -bottom-6 -left-6 z-20 bg-background border border-primary/30 p-6 rounded-xl shadow-xl box-glow">
@@ -28,8 +28,12 @@ export function About() {
 
           <FadeIn direction="left" delay={0.2}>
             <div className="max-w-xl">
-              <h2 className="text-primary font-medium tracking-widest uppercase mb-4 flex items-center gap-4">
-                <span className="w-12 h-px bg-primary"></span>
+              <div className="flex items-center gap-4 mb-4">
+                <span className="w-12 h-1 bg-primary rounded-full"></span>
+                <span className="w-2 h-1 bg-primary rounded-full"></span>
+                <span className="w-1 h-1 bg-primary rounded-full"></span>
+              </div>
+              <h2 className="font-display text-primary font-medium tracking-widest uppercase mb-4 flex items-center gap-4">
                 Our Story
               </h2>
               <h3 className="font-display text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
