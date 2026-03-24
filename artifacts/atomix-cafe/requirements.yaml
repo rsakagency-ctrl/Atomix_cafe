@@ -1,0 +1,30 @@
+packages:
+  "framer-motion": "For premium smooth scroll and scroll-triggered animations"
+  "clsx": "For merging tailwind classes"
+  "tailwind-merge": "For merging tailwind classes safely"
+  "lucide-react": "For beautiful consistent icons"
+
+images:
+  - path: "artifacts/atomix-cafe/public/images/hero-bg.png"
+    description: "High quality photography of a luxurious dark rooftop cafe at night, warm amber lighting, string lights, city skyline in the background, elegant table setup, photorealistic, 8k"
+    aspect_ratio: "16:9"
+  - path: "artifacts/atomix-cafe/public/images/about-img.png"
+    description: "Cozy corner in a premium rooftop cafe, plush dark velvet seating, neon glow, warm ambient lighting, elegant dark aesthetic"
+    aspect_ratio: "3:4"
+  - path: "artifacts/atomix-cafe/public/images/gallery-1.png"
+    description: "Latte art on a dark textured table with warm rim lighting, luxurious cafe setting"
+    aspect_ratio: "1:1"
+  - path: "artifacts/atomix-cafe/public/images/gallery-2.png"
+    description: "Gourmet burger and fries on a dark slate board, dark moody lighting, high end food photography"
+    aspect_ratio: "4:3"
+  - path: "artifacts/atomix-cafe/public/images/gallery-3.png"
+    description: "Neon sign glowing in a dark aesthetic cafe setting, warm amber and orange tones"
+    aspect_ratio: "3:4"
+  - path: "artifacts/atomix-cafe/public/images/gallery-4.png"
+    description: "People enjoying drinks at an aesthetic rooftop bar at night, blurred city lights background, moody luxurious atmosphere"
+    aspect_ratio: "16:9"
+
+notes:
+  - Frontend only application with static data
+  - Sections are designed for a single page scrolling experience
+  - Google Maps iframe uses the standard maps.google.com/maps embed format

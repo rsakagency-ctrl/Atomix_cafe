@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Atomix Cafe"
+version = "1.0.0"
+id = "artifacts/atomix-cafe"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 21188
+
+[services.development]
+run = "pnpm --filter @workspace/atomix-cafe run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/atomix-cafe", "run", "build" ]
+publicDir = "artifacts/atomix-cafe/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21188"
+BASE_PATH = "/"

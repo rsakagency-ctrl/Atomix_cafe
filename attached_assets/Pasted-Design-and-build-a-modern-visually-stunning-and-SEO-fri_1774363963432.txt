@@ -1,0 +1,76 @@
+Design and build a modern, visually stunning, and SEO-friendly website for a rooftop cafe business with the following details:
+
+Business Name: Atomix Cafe | Rooftop Cafe in Jorhat
+Category: Cafe / Rooftop Dining
+Phone Number: 8876360795
+Address: 4th floor, Baruah Chariali, D M Guest House, A T Road, Jorhat, Assam 785001
+Google Maps Link: https://maps.app.goo.gl/qAqP1aAEJdW7A7USA
+
+Website Goals:
+
+Attract local customers in Jorhat
+Showcase rooftop ambiance and cafe experience
+Encourage calls, directions, and visits
+Rank well on Google (local SEO optimization)
+
+Design Requirements:
+
+Elegant, modern rooftop cafe aesthetic
+Warm, inviting color palette (dark tones + neon or ambient lighting feel)
+Mobile-first responsive design
+Smooth scrolling and subtle animations
+High-quality image sections (use placeholders for food, rooftop views, night vibes)
+
+Pages/Sections to Include:
+
+Homepage
+Hero section with cafe tagline (e.g., “Experience Jorhat’s Best Rooftop Vibes”)
+Call-to-action buttons: “Call Now” and “Get Directions”
+Highlights: rooftop seating, ambiance, food quality
+About Us
+Short story about the cafe
+Emphasize rooftop experience, atmosphere, and uniqueness in Jorhat
+Menu Section
+Categorized menu (Coffee, Beverages, Snacks, Main Course, Desserts)
+Stylish layout (cards or grid)
+Placeholder items with prices
+Gallery
+Rooftop views, food, night lighting, seating
+Grid or masonry layout
+Contact Section
+Click-to-call phone number
+Full address
+Embedded Google Map
+Directions button
+Reviews Section
+Placeholder customer testimonials
+Star ratings
+Footer
+Contact info
+Social media icons
+Quick links
+Location keywords
+
+SEO Requirements:
+
+Optimize for keywords like:
+“Best rooftop cafe in Jorhat”
+“Cafe in Jorhat Assam”
+“Rooftop restaurant in Jorhat”
+Add proper meta title and description
+Use semantic HTML structure (H1, H2, etc.)
+Optimize images with alt text
+Fast loading performance
+Include local business schema markup (JSON-LD)
+
+Extra Features:
+
+Sticky navigation bar
+WhatsApp chat button (optional with phone number)
+Google Maps integration
+Click-to-call button for mobile users
+
+Tone & Style:
+
+Trendy, youthful, premium yet cozy
+Focus on experience, vibe, and relaxation
